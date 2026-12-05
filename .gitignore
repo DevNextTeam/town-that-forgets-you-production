@@ -1,0 +1,40 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary files and caches
+.cache/
+.cache*/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+
+# Generated production data
+work/
+videos/
+renders/
+frames/
+audio/
+models/
+
+# Video and audio outputs
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+
+# Model files
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Local environment
+.env
+.env.*
+!.env.example
